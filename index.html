@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности — BalaPlan</title>
+  <meta name="description" content="Құпиялылық саясаты / Политика конфиденциальности сервиса BalaPlan — автоматизация и управление детскими садами Республики Казахстан.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0FA47F;
+      --primary-hover: #0c8c6c;
+      --primary-light: rgba(15, 164, 127, 0.08);
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-border: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --text-subtle: #94A3B8;
+      --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0F17;
+        --surface: #111827;
+        --surface-border: #1F2937;
+        --text-main: #F8FAFC;
+        --text-muted: #94A3B8;
+        --text-subtle: #64748B;
+        --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.88);
+      border-bottom: 1px solid var(--surface-border);
+    }
+    @media (prefers-color-scheme: dark) {
+      header {
+        background: rgba(17, 24, 39, 0.88);
+      }
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(15, 164, 127, 0.25);
+    }
+
+    .brand-text h1 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      font-size: 0.74rem;
+      color: var(--primary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--surface-border);
+      padding: 3px;
+      border-radius: 999px;
+    }
+
+    .lang-btn {
+      padding: 5px 11px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: transparent;
+      color: var(--text-muted);
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--text-main);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .contact-link {
+      padding: 7px 16px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #FFFFFF !important;
+      text-decoration: none;
+      transition: background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .contact-link:hover {
+      background: var(--primary-hover);
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 44px 24px 80px;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .hero-meta {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* JURISDICTION NOTICE */
+    .jurisdiction-card {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      box-shadow: var(--card-shadow);
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .jurisdiction-card strong {
+      color: var(--text-main);
+    }
+
+    /* CONTENT SECTIONS */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .section-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-main);
+    }
+
+    .section-card h3 .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 1rem;
+    }
+
+    .section-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 12px;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card ul, .section-card ol {
+      margin: 12px 0 16px 24px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .section-card li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    /* ACCOUNT DELETION CALLOUT */
+    .action-box {
+      border: 1px dashed var(--primary);
+      border-radius: 12px;
+      padding: 22px;
+      background: var(--primary-light);
+      margin-top: 18px;
+    }
+
+    .btn-action {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff !important;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      margin-top: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-action:hover {
+      background: var(--primary-hover);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--surface-border);
+      text-align: center;
+      padding: 36px 24px;
+      color: var(--text-subtle);
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* 3-LANGUAGE TOGGLE LOGIC */
+    .content-kz,
+    .content-en {
+      display: none;
+    }
+
+    .content-ru {
+      display: block;
+    }
+
+    body.lang-kz .content-ru,
+    body.lang-kz .content-en {
+      display: none !important;
+    }
+    body.lang-kz .content-kz {
+      display: block !important;
+    }
+
+    body.lang-ru .content-kz,
+    body.lang-ru .content-en {
+      display: none !important;
+    }
+    body.lang-ru .content-ru {
+      display: block !important;
+    }
+
+    body.lang-en .content-kz,
+    body.lang-en .content-ru {
+      display: none !important;
+    }
+    body.lang-en .content-en {
+      display: block !important;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 16px 60px;
+      }
+      .section-card {
+        padding: 22px 18px;
+      }
+      .hero h2 {
+        font-size: 1.7rem;
+      }
+      .nav-container {
+        padding: 12px 16px;
+      }
+    }
+  </style>
+</head>
+<body class="lang-kz">
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="logo.png" alt="BalaPlan Logo" class="brand-logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <h1>BalaPlan</h1>
+          <span class="content-kz">Құпиялылық саясаты</span>
+          <span class="content-ru">Конфиденциальность</span>
+          <span class="content-en">Legal & Privacy</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" id="btn-kz" onclick="setLang('kz')">ҚАЗ</button>
+          <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">РУС</button>
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')">ENG</button>
+        </div>
+        <a href="mailto:support@balaplan.kz" class="contact-link">
+          <span class="content-kz">Қолдау</span>
+          <span class="content-ru">Поддержка</span>
+          <span class="content-en">Support</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-badge">
+        <span>🇰🇿</span>
+        <span class="content-kz">Қазақстан Республикасының заңнамасына сәйкес</span>
+        <span class="content-ru">Законодательство Республики Казахстан</span>
+        <span class="content-en">Republic of Kazakhstan Law Compliance</span>
+      </div>
+      <h2 class="content-kz">BalaPlan құпиялылық саясаты</h2>
+      <h2 class="content-ru">Политика конфиденциальности BalaPlan</h2>
+      <h2 class="content-en">BalaPlan Privacy Policy</h2>
+      <div class="hero-meta">
+        <span class="content-kz">ҚР «Дербес деректер және оларды қорғау туралы» Заңы мен Apple ережелеріне сәйкес қолданыстағы редакция</span>
+        <span class="content-ru">Действующая редакция • Обновлено в соответствии с Законом РК «О персональных данных и их защите»</span>
+        <span class="content-en">Current Edition • In accordance with RK Personal Data Protection Laws & Apple Guidelines</span>
+      </div>
+    </div>
+
+    <!-- JURISDICTION STATEMENT -->
+    <div class="jurisdiction-card">
+      <div class="content-kz">
+        Осы Құпиялылық саясаты <strong>BalaPlan</strong> Интернет-ресурсы мен Қызметінің барлық Пайдаланушыларына қолданылады. Пайдаланушылар осы Саясатта сипатталғандай өздерінің дербес деректерін өңдеуге тікелей келісім береді. Өңдеу дербес деректермен жасалатын кез келген әрекетті, оның ішінде жинауды, жазуды, жүйелеуді, сақтауды, пайдалануды, үшінші тұлғаларға беруді, бұғаттауды және жоюды білдіреді. Компания деректер бақылаушысы болып табылады және Қазақстан Республикасының заңнамасында көзделген тәртіппен деректерді қорғауға жауапты.
+      </div>
+      <div class="content-ru">
+        Настоящая Политика конфиденциальности применяется ко всем Пользователям Интернет-ресурса и Сервиса <strong>BalaPlan</strong> («Компания», «Сервис»). Пользователи прямо соглашаются на обработку своих персональных данных, как это описано в настоящей Политике. Компания является контролером данных, отвечает за цели обработки персональных данных Пользователей и может передавать персональные данные или поручать их обработку любой третьей стороне в порядке, предусмотренном законодательством Республики Казахстан.
+      </div>
+      <div class="content-en">
+        This Privacy Policy applies to all Users of the <strong>BalaPlan</strong> platform and mobile services ("Company", "Service"). Users explicitly consent to the processing of their personal data as described herein. The Company acts as the data controller and may process or transfer personal data in compliance with the Law of the Republic of Kazakhstan and international data protection standards.
+      </div>
+    </div>
+
+    <!-- ================= 1. КАЗАХСКИЙ КОНТЕНТ (KZ) ================= -->
+    <div class="content-kz">
+
+      <!-- 1. Деректерді жинау -->
+      <section class="section-card">
+        <h3><span class="icon">📋</span> 1. Дербес деректерді жинау</h3>
+        <p>Компания балабақшаларды басқару және есепке алу бойынша өз Қызметтерін ұсына отырып, Пайдаланушылардың байланыс деректерін қажет етеді. Байланысты қамтамасыз ету және қызмет көрсету сапасын арттыру үшін келесі дербес деректер сұралады:</p>
+        <ul>
+          <li>Пайдаланушының Т.А.Ә.;</li>
+          <li>Тұратын қаласы;</li>
+          <li>Ұялы телефон нөмірі;</li>
+          <li>Электрондық пошта мекенжайы (email);</li>
+          <li>Жеке сәйкестендіру нөмірі (ЖСН / ИИН);</li>
+          <li>Жынысы;</li>
+          <li>Туған күні;</li>
+          <li>Пайдаланылатын мобильді құрылғы туралы ақпарат (моделі, ОЖ, қосымша нұсқасы).</li>
+        </ul>
+        <p>Өтінімдерді өңдеу, балалардың қатысуын есепке алу және Қызметтерді көрсету барысында Компания мынадай қосымша ақпаратты жинауы және сақтауы мүмкін:</p>
+        <ul>
+          <li>Мекенжай және өзге де байланыс деректері (пайдаланылатын қызметтерге байланысты);</li>
+          <li>Пайдаланушылардың қалауы бойынша және олардың келісімімен жаңалықтар таспасы, топтық галереялар мен профильдер үшін жіберілетін балалардың, қызметкерлердің фотосуреттері;</li>
+          <li>Қосымша ішіндегі чаттағы хат-хабарлар мен Компанияның қолдау қызметіне жолданған хабарламалар;</li>
+          <li>Пайдаланушының жүйемен өзара әрекеттесуі туралы ақпарат, геолокация немесе IP-мекенжай деректері;</li>
+          <li>Чатта және садик жаңалықтарында дауыстық хабарламалар, фото мен бейнежазбалар жіберу үшін микрофон мен камера деректері;</li>
+          <li>Жеке тұлғаны немесе балабақшаның заңды тұлғасын растау үшін сұралатын қосымша құжаттар (құрылтай құжаттары, анықтамалар, бұйрықтар).</li>
+        </ul>
+      </section>
+
+      <!-- 2. Пайдалану -->
+      <section class="section-card">
+        <h3><span class="icon">🎯</span> 2. Дербес деректерді пайдалану</h3>
+        <p>Дербес деректерді жинаудағы Компанияның басты мақсаты — Пайдаланушыларға қауіпсіз және сапалы қызмет көрсету. Компания қаржылық қызметке байланысты жеке және құпия деректерді, сондай-ақ ресми жеке басын куәландыратын құжаттардың нөмірлерін ешбір жағдайда жарияламайды.</p>
+        <p>Пайдаланушылар Компанияның олардың дербес деректерін мына мақсаттарда пайдалануына келіседі:</p>
+        <ul>
+          <li>Пайдалану шарттарын орындау;</li>
+          <li>Балабақша мен ата-аналар арасындағы байланыс мүмкіндіктерін (чаттар, хабарландырулар) қамтамасыз ету;</li>
+          <li>Дауларды шешу, пікірлер жинау және ақауларды дер кезінде жою;</li>
+          <li>Мектепке дейінгі қызметтердің сапасын және ақпараттық мазмұнын жетілдіру;</li>
+          <li>Пайдаланушыларды Қызмет жаңартулары мен балабақшаның маңызды оқиғалары туралы хабардар ету;</li>
+          <li>Push-хабарламалар, SMS және email арқылы сервистік хабарламалар жіберу (олардан кез келген уақытта бас тартуға болады);</li>
+          <li>Пайдаланушының жеке басын куәландыру және қызметкерлердің өкілеттігін растау;</li>
+          <li>Қазақстан Республикасының заңнамасында көзделген жағдайларда мәліметтердің дәлдігін тексеру.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Геолокация және ЖУЕ -->
+      <section class="section-card">
+        <h3><span class="icon">📍</span> 3. Геолокация және жұмыс уақытын есепке алу (ЖУЕ / УРВ)</h3>
+        <p>BalaPlan жүйесінде мектепке дейінгі мекеме қызметкерлері үшін геоаймақ (геофенсинг) негізінде жұмыс уақытын есепке алу функциясы қарастырылған:</p>
+        <ul>
+          <li>Геолокация тек балабақша аумағында қызметкердің жұмысқа келуін және кетуін тіркеу үшін ғана қолданылады.</li>
+          <li>Жүйе қызметкерлердің жұмыс орнынан тыс жердегі қозғалысын бақыламайды.</li>
+          <li>Ата-аналар мен балалар үшін үздіксіз фондық геолокация қадағалауы өшірілген.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Үшінші тұлғаларға беру -->
+      <section class="section-card">
+        <h3><span class="icon">🤝</span> 4. Деректерді үшінші тұлғаларға беру</h3>
+        <p>Компания Пайдаланушылардың дербес деректерін олардың келісімінсіз үшінші тұлғаларға маркетингтік мақсатта сатпайды және бермейді.</p>
+        <p>Компания дербес деректерді мына тұлғаларға бере алады:</p>
+        <ul>
+          <li>Қызметтің жұмысын қамтамасыз ететін инфрақұрылымдық серіктестерге (Google Cloud / Firebase бұлттық сақтау жүйелері);</li>
+          <li>Қолданбаның тұрақтылығын талдау және жүйелік push-хабарламаларды жеткізу сервистеріне (Apple APNs);</li>
+          <li>Қорғалған чат құралдарын енгізу жөніндегі қызмет провайдерлеріне;</li>
+          <li>Пайдаланушылар деректерін жіберуді тікелей сұраған үшінші тұлғаларға;</li>
+          <li>Қазақстан Республикасының құқық қорғау және мемлекеттік органдарына — тек ҚР қолданыстағы заңнамасына қатаң сәйкес ресімделген ресми сұрау салу бойынша.</li>
+        </ul>
+      </section>
+
+      <!-- 5. Cookie файлдары -->
+      <section class="section-card">
+        <h3><span class="icon">🍪</span> 5. Cookie файлдары және сәйкестендіргіштер</h3>
+        <p>Компания ақпарат ағынын талдау, пайдаланушы сессиясын сақтау және қауіпсіздікті қамтамасыз ету үшін cookie файлдары мен жүйелік таңбаларды қолдана алады. Пайдаланушылар кез келген уақытта құрылғы баптаулары арқылы cookie файлдарын тазалай алады.</p>
+      </section>
+
+      <!-- 6. Қауіпсіздік -->
+      <section class="section-card">
+        <h3><span class="icon">🔒</span> 6. Қауіпсіздік және деректерді сақтау</h3>
+        <p>Пайдаланушылардың дербес деректері Қазақстан Республикасының заңнамасына сәйкес ақпараттық қауіпсіздіктің барлық талаптарына жауап беретін Деректерді өңдеу орталықтарында (ДӨО) сақталады. Қауіпсіздік үшін TLS/HTTPS шифрлауы, күрделі құпиясөздер мен қызметкерлердің қолжетімділік деңгейлерін шектеу шаралары қолданылады.</p>
+        <p>Дербес деректерді жинау, өңдеу, қорғау және жою ҚР «Дербес деректер және оларды қорғау туралы» Заңының талаптарына қатаң сәйкестікте жүзеге асырылады.</p>
+      </section>
+
+      <!-- 7. Аккаунтты жою (Apple ережесі) -->
+      <section class="section-card">
+        <h3><span class="icon">🗑️</span> 7. Аккаунт пен дербес деректерді жою</h3>
+        <p>Apple App Store Review Guidelines (5.1.1(v) тармағы) талаптарына және ҚР заңнамасына сәйкес, әрбір Пайдаланушы кез келген уақытта өз келісімін кері қайтарып, мобильді қолданба арқылы аккаунтын және барлық дербес деректерін толықтай өшіруге құқылы.</p>
+        <div class="action-box">
+          <p><strong>Қолданбаның «Профиль» бөлімі арқылы тікелей өшіру қадамдары:</strong></p>
+          <ol>
+            <li>BalaPlan мобильді қосымшасына кіріп, <strong>«Профиль»</strong> бөліміне өтіңіз.</li>
+            <li>Экранды төмен қарай жылжытып, <strong>«Тіркелгіні жою»</strong> (Удалить аккаунт) қызыл батырмасын басыңыз.</li>
+            <li>Ашылған диалогтық терезеде аккаунтты жою туралы ескертуді растаңыз.</li>
+            <li>Жүйе пайдаланушының дербес мәліметтерін өшіреді/деперсонализациялайды, авторизация сессиясын қауіпсіз аяқтайды және жүйеден шығарады.</li>
+          </ol>
+          <p style="margin-top: 14px; font-size: 0.9rem; color: var(--text-muted);">
+            <em>Баламалы тәсіл:</em> Сондай-ақ тіркелген телефон нөміріңізді көрсете отырып, біздің қолдау қызметіне электрондық пошта арқылы өтініш жібере аласыз:
+          </p>
+          <a href="mailto:support@balaplan.kz?subject=BalaPlan%20аккаунтын%20жою%20туралы%20өтініш" class="btn-action">Қолдау қызметіне хат жолдау</a>
+        </div>
+      </section>
+
+      <!-- 8. Өзгерістер -->
+      <section class="section-card">
+        <h3><span class="icon">🔄</span> 8. Саясатқа өзгерістер енгізу</h3>
+        <p>Компания Қызметті дамытуға немесе ҚР заңнамасының өзгеруіне байланысты осы Саясаттың шарттарын кез келген уақытта жаңартуға құқылы. Саясат өзгергеннен кейін Қызметті одан әрі пайдалану жаңартылған шарттармен келісуді білдіреді.</p>
+      </section>
+
+      <!-- 9. Байланыс -->
+      <section class="section-card">
+        <h3><span class="icon">✉️</span> 9. Байланыс ақпараты</h3>
+        <p>Осы Құпиялылық саясатына немесе дербес деректерді қорғауға қатысты кез келген сұрақтар бойынша бізбен байланыса аласыз:</p>
+        <ul>
+          <li><strong>Қызмет атауы:</strong> «BalaPlan» ақпараттық жүйесі</li>
+          <li><strong>Электрондық пошта:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
+          <li><strong>Юрисдикция:</strong> Қазақстан Республикасы</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- ================= 2. РУССКИЙ КОНТЕНТ (RU) ================= -->
+    <div class="content-ru">
+
+      <!-- 1. Сбор данных -->
+      <section class="section-card">
+        <h3><span class="icon">📋</span> 1. Сбор персональных данных</h3>
+        <p>Компания, предлагая свои Услуги по учету и управлению детскими садами, нуждается в сведениях о коммуникационных реквизитах Пользователей. Чтобы поддерживать связь с клиентом и обеспечить качество обслуживания, запрашиваются следующие персональные данные:</p>
+        <ul>
+          <li>ФИО Пользователя;</li>
+          <li>Город проживания;</li>
+          <li>Мобильный телефон;</li>
+          <li>Адрес электронной почты;</li>
+          <li>Индивидуальный идентификационный номер (ИИН);</li>
+          <li>Пол;</li>
+          <li>Дата рождения;</li>
+          <li>Информация об используемом мобильном устройстве (модель, ОС, версия приложения).</li>
+        </ul>
+        <p>В процессе обработки Заявок, учета посещаемости детей и оказания Услуг Компания может собирать и хранить следующую дополнительную информацию:</p>
+        <ul>
+          <li>Адрес и иная контактная информация (в зависимости от используемых функций детского сада);</li>
+          <li>По желанию Пользователей и при их согласии направляются фотографии детей, персонала и групп для новостной ленты, галерей и оформления профилей;</li>
+          <li>Сообщения, направляемые в переписке между Пользователями в рамках встроенного чата, и обращения в службу поддержки Компании;</li>
+          <li>Иная информация о взаимодействии Пользователя с информационной системой Компании и её партнёров, статистика посещений Интернет-ресурса, включая данные о геолокации или IP-адресе Пользователя;</li>
+          <li>Данные с микрофона и камеры для передачи голосовых сообщений, фотографий и видео в чате между Пользователями и в новостях садика;</li>
+          <li>Дополнительная информация, которую Компания запрашивает для удостоверения личности или юридического лица детского сада (учредительные документы, справки, приказы).</li>
+        </ul>
+      </section>
+
+      <!-- 2. Использование -->
+      <section class="section-card">
+        <h3><span class="icon">🎯</span> 2. Использование персональных данных</h3>
+        <p>Главная цель Компании при сборе персональных данных — предоставление Пользователям безопасных и эффективных Услуг детского сада, включая удобный клиентский сервис. Компания ни при каких обстоятельствах не публикует личные и конфиденциальные данные, связанные с финансовой деятельностью, а также номера официальных удостоверений личности.</p>
+        <p>Пользователи соглашаются с тем, что Компания может использовать их персональные данные для:</p>
+        <ul>
+          <li>Исполнения Условий использования Сервиса с Пользователями;</li>
+          <li>Предоставления коммуникационных возможностей (чаты, объявления) и улучшения качества взаимодействия между детским садом и родителями;</li>
+          <li>Разрешения споров, сбора отзывов и оперативного выявления неисправностей;</li>
+          <li>Анализа и совершенствования качества дошкольных услуг и информационного наполнения;</li>
+          <li>Информирования Пользователей об обновлениях Сервиса и важных событиях детского сада;</li>
+          <li>Индивидуальных сервисных рассылок посредством push-уведомлений, электронной почты и СМС (от которых Пользователи могут отказаться в любой момент);</li>
+          <li>Удостоверения личности и подтверждения полномочий сотрудников садика;</li>
+          <li>Сравнения данных для подтверждения их точности и проверки в случаях, предусмотренных законодательством Республики Казахстан.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Геолокация и УРВ -->
+      <section class="section-card">
+        <h3><span class="icon">📍</span> 3. Геолокация и учет рабочего времени (УРВ)</h3>
+        <p>Для сотрудников дошкольных организаций в BalaPlan реализована функция учета рабочего времени на базе геозоны (геофенсинга):</p>
+        <ul>
+          <li>Геолокация используется строго для фиксации времени прихода и ухода сотрудника в пределах согласованного периметра детского сада.</li>
+          <li>Сервис не отслеживает маршруты перемещения сотрудников за пределами рабочего места и рабочего графика.</li>
+          <li>Для родителей и детей непрерывное фоновое отслеживание геолокации отключено.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Передача третьим лицам -->
+      <section class="section-card">
+        <h3><span class="icon">🤝</span> 4. Передача данных третьим лицам</h3>
+        <p>Компания не продаёт и не предоставляет персональные данные Пользователей третьим лицам для сторонних маркетинговых целей без прямого согласия Пользователей.</p>
+        <p>Компания может предоставлять персональные данные Пользователей:</p>
+        <ul>
+          <li>Провайдерам инфраструктурных услуг, обеспечивающим функционирование Сервиса (облачные сервера хранения данных Google Cloud / Firebase);</li>
+          <li>Компаниям по аналитике стабильности приложения и сервисам доставки системных push-уведомлений (Apple APNs);</li>
+          <li>Провайдерам услуг по обеспечению защищенных коммуникаций (инструменты чата внутри системы);</li>
+          <li>Третьим лицам, которым Пользователи прямо поручают направить свои данные;</li>
+          <li>Правоохранительным органам и государственным органам Республики Казахстан исключительно по официальному запросу, оформленному в строгом соответствии с действующим законодательством РК.</li>
+        </ul>
+      </section>
+
+      <!-- 5. Куки и технологии отслеживания -->
+      <section class="section-card">
+        <h3><span class="icon">🍪</span> 5. Куки-файлы (Cookies)</h3>
+        <p>Компания может использовать куки-файлы (cookies) и системные идентификаторы для анализа потока информации, сохранения авторизационной сессии, измерения эффективности интерфейса и обеспечения надежности и безопасности.</p>
+        <p>Пользователи могут в любой момент очистить куки-файлы или отключить их сохранение в настройках своего браузера или устройства.</p>
+      </section>
+
+      <!-- 6. Безопасность -->
+      <section class="section-card">
+        <h3><span class="icon">🔒</span> 6. Безопасность и хранение данных</h3>
+        <p>Персональные данные Пользователей хранятся в защищенных центрах обработки данных, отвечающих всем требованиям информационной безопасности согласно законодательству Республики Казахстан. Для защиты персональных данных применяются шифрование трафика (TLS/HTTPS), строгие парольные политики, двухфакторная верификация и разграничение прав доступа сотрудников.</p>
+        <p>Использование, предоставление, обезличивание, блокирование, удаление и уничтожение данных осуществляются уполномоченными представителями Компании в строгом соответствии с требованиями Закона РК «О персональных данных и их защите».</p>
+      </section>
+
+      <!-- 7. Удаление аккаунта (Apple Guideline 5.1.1(v)) -->
+      <section class="section-card">
+        <h3><span class="icon">🗑️</span> 7. Удаление аккаунта и персональных данных</h3>
+        <p>В соответствии с официальными требованиями Apple App Store Review Guidelines (п. 5.1.1(v)) и законодательством Республики Казахстан, каждый Пользователь имеет право в любой момент самостоятельно удалить свой аккаунт и связанные с ним персональные данные непосредственно внутри мобильного приложения.</p>
+        <div class="action-box">
+          <p><strong>Пошаговое удаление через раздел «Профиль» в приложении:</strong></p>
+          <ol>
+            <li>Откройте приложение BalaPlan и перейдите во вкладку <strong>«Профиль»</strong>.</li>
+            <li>Прокрутите экран вниз до карточки действий с аккаунтом и нажмите красную кнопку <strong>«Удалить аккаунт»</strong>.</li>
+            <li>В появившемся диалоговом окне подтвердите удаление аккаунта.</li>
+            <li>Приложение отправит запрос на удаление, личные данные Пользователя будут удалены/деперсонализированы, а активная авторизационная сессия будет мгновенно и безопасно завершена.</li>
+          </ol>
+          <p style="margin-top: 14px; font-size: 0.9rem; color: var(--text-muted);">
+            <em>Альтернативный способ:</em> Вы также можете направить запрос на удаление данных с указанием зарегистрированного номера телефона на наш email:
+          </p>
+          <a href="mailto:support@balaplan.kz?subject=Запрос%20на%20удаление%20аккаунта%20BalaPlan" class="btn-action">Запросить удаление через службу поддержки</a>
+        </div>
+      </section>
+
+      <!-- 8. Изменения -->
+      <section class="section-card">
+        <h3><span class="icon">🔄</span> 8. Изменения настоящей Политики</h3>
+        <p>Компания оставляет за собой право в любой момент обновлять и изменять условия настоящей Политики в связи с развитием Сервиса или изменениями законодательства РК. Актуальная редакция всегда доступна по адресу настоящего сайта. Продолжение использования Сервиса после обновления Политики подтверждает согласие Пользователя с внесенными изменениями.</p>
+      </section>
+
+      <!-- 9. Контакты -->
+      <section class="section-card">
+        <h3><span class="icon">✉️</span> 9. Контакты и обратная связь</h3>
+        <p>По всем вопросам, связанным с настоящей Политикой конфиденциальности, защитой персональных данных или работой Сервиса, вы можете обратиться к нам:</p>
+        <ul>
+          <li><strong>Сервис:</strong> Информационная система «BalaPlan»</li>
+          <li><strong>Электронная почта:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
+          <li><strong>Юрисдикция:</strong> Республика Казахстан</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- ================= 3. АНГЛИЙСКИЙ КОНТЕНТ (EN) ================= -->
+    <div class="content-en">
+
+      <!-- 1. Data Collection -->
+      <section class="section-card">
+        <h3><span class="icon">📋</span> 1. Collection of Personal Data</h3>
+        <p>To provide preschool management and attendance services, the Company requires user contact and identification details:</p>
+        <ul>
+          <li>User Full Name;</li>
+          <li>City of residence;</li>
+          <li>Mobile phone number;</li>
+          <li>Email address;</li>
+          <li>Individual Identification Number (IIN);</li>
+          <li>Gender & Date of birth;</li>
+          <li>Device details (device model, operating system, app version).</li>
+        </ul>
+        <p>During the provision of educational and attendance services, the Company may also collect:</p>
+        <ul>
+          <li>Contact and address details corresponding to kindergarten enrollment;</li>
+          <li>Photos and media uploaded by staff and parents for news and child profiles;</li>
+          <li>Messages exchanged within the in-app chat between staff and parents;</li>
+          <li>Interaction logs, IP addresses, and geolocation data;</li>
+          <li>Camera and microphone inputs used for multimedia, photos, and voice notes in the chat;</li>
+          <li>Verification documents requested to confirm organizational or parental identity.</li>
+        </ul>
+      </section>
+
+      <!-- 2. Data Usage -->
+      <section class="section-card">
+        <h3><span class="icon">🎯</span> 2. Purpose of Processing</h3>
+        <p>The primary purpose of collecting personal data is delivering secure and seamless kindergarten administrative services. Under no circumstances does the Company disclose financial credentials or personal identity documents.</p>
+        <p>Users agree that the Company may process their data for:</p>
+        <ul>
+          <li>Executing the Terms of Service;</li>
+          <li>Providing in-app communication channels between educators and parents;</li>
+          <li>Resolving disputes and maintaining application performance;</li>
+          <li>Analyzing and improving kindergarten management features;</li>
+          <li>Transmitting transactional service push notifications, SMS, or emails;</li>
+          <li>Verifying user identities in accordance with applicable laws.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Geofencing -->
+      <section class="section-card">
+        <h3><span class="icon">📍</span> 3. Location Tracking & Working Hours</h3>
+        <p>BalaPlan applies location geofencing strictly to kindergarten employees:</p>
+        <ul>
+          <li>Location is collected solely to verify presence within the kindergarten perimeter when recording shifts.</li>
+          <li>No background location tracking is performed outside working hours or away from the kindergarten.</li>
+          <li>Parents and children do not have continuous location tracking enabled.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Third-Party Sharing -->
+      <section class="section-card">
+        <h3><span class="icon">🤝</span> 4. Third-Party Disclosure</h3>
+        <p>We do not sell personal data to third parties for advertising purposes. Data may only be shared with:</p>
+        <ul>
+          <li>Cloud infrastructure providers (Google Firebase / Google Cloud Storage);</li>
+          <li>Notification delivery networks (Apple Push Notification service);</li>
+          <li>Law enforcement and government agencies of the Republic of Kazakhstan upon strict official legal request.</li>
+        </ul>
+      </section>
+
+      <!-- 5. Cookies -->
+      <section class="section-card">
+        <h3><span class="icon">🍪</span> 5. Cookies & Identifiers</h3>
+        <p>The Service may use cookies and system tokens to maintain secure authentication sessions and measure interface performance. Users may clear cookies at any time via device settings.</p>
+      </section>
+
+      <!-- 6. Security -->
+      <section class="section-card">
+        <h3><span class="icon">🔒</span> 6. Security & Storage</h3>
+        <p>Personal data is stored in certified cloud data centers adhering to international security standards and the Personal Data Protection Law of the Republic of Kazakhstan. Transmission is protected via TLS/HTTPS encryption with role-based access restrictions.</p>
+      </section>
+
+      <!-- 7. Account Deletion -->
+      <section class="section-card">
+        <h3><span class="icon">🗑️</span> 7. Account Deletion (Apple Guideline 5.1.1(v))</h3>
+        <p>In strict accordance with Apple App Store Review Guideline 5.1.1(v) and Republic of Kazakhstan privacy statutes, every User possesses the absolute right to delete their account and associated personal data directly within the mobile application at any time.</p>
+        <div class="action-box">
+          <p><strong>Direct In-App Deletion Steps via "Profile":</strong></p>
+          <ol>
+            <li>Open the BalaPlan mobile application and navigate to the <strong>Profile</strong> tab.</li>
+            <li>Scroll down to the account actions section and tap the red <strong>"Delete account"</strong> button.</li>
+            <li>Confirm your decision in the prompt alert dialog.</li>
+            <li>The system immediately processes account purge: personal identifiers and authorization tokens are permanently deleted/anonymized, and your active session is securely terminated.</li>
+          </ol>
+          <p style="margin-top: 14px; font-size: 0.9rem; color: var(--text-muted);">
+            <em>Alternative method:</em> You may also submit a deletion request with your registered phone number to our customer support team:
+          </p>
+          <a href="mailto:support@balaplan.kz?subject=BalaPlan%20Account%20Deletion%20Request" class="btn-action">Request Account Deletion via Email</a>
+        </div>
+      </section>
+
+      <!-- 8. Policy Updates -->
+      <section class="section-card">
+        <h3><span class="icon">🔄</span> 8. Policy Changes</h3>
+        <p>We may update this Privacy Policy from time to time. Continued use of BalaPlan following modifications constitutes acceptance of the revised policy.</p>
+      </section>
+
+      <!-- 9. Contacts -->
+      <section class="section-card">
+        <h3><span class="icon">✉️</span> 9. Contact Information</h3>
+        <p>For questions or data access requests, please contact us at:</p>
+        <ul>
+          <li><strong>Platform:</strong> BalaPlan Kindergarten System</li>
+          <li><strong>Email:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
+          <li><strong>Jurisdiction:</strong> Republic of Kazakhstan</li>
+        </ul>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year">2024</span> BalaPlan. Барлық құқықтар қорғалған • Все права защищены • All rights reserved.</p>
+    <p style="margin-top: 6px;">Қазақстан Республикасының балабақшаларын автоматтандыру және басқару жүйесі</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function setLang(lang) {
+      document.body.classList.remove('lang-kz', 'lang-ru', 'lang-en');
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+
+      if (lang === 'kz') {
+        document.body.classList.add('lang-kz');
+        document.getElementById('btn-kz').classList.add('active');
+      } else if (lang === 'en') {
+        document.body.classList.add('lang-en');
+        document.getElementById('btn-en').classList.add('active');
+      } else {
+        document.body.classList.add('lang-ru');
+        document.getElementById('btn-ru').classList.add('active');
+      }
+    }
+  </script>
+</body>
+</html>
