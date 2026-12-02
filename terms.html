@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="kk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Условия использования (EULA) — BalaPlan</title>
-  <meta name="description" content="Пайдалану шарттары / Условия использования (EULA) / Terms of Use сервиса BalaPlan — автоматизация и управление детскими садами Республики Казахстан.">
+  <title>BalaPlan пайдалану шарттары</title>
+  <meta name="description" content="Пайдалану шарттары / Условия использования / Terms of Service платформы BalaPlan.">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,71 +98,88 @@
     }
 
     .brand-text h1 {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 800;
       color: var(--text-main);
-      display: flex;
-      align-items: center;
-      gap: 6px;
+      line-height: 1.1;
     }
 
     .brand-text span {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      display: block;
+      font-size: 0.74rem;
+      color: var(--primary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
 
-    .nav-links {
+    .nav-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
 
     .nav-link {
-      font-size: 0.9rem;
-      font-weight: 500;
+      font-size: 0.86rem;
+      font-weight: 600;
       color: var(--text-muted);
       text-decoration: none;
       transition: color 0.15s ease;
+      white-space: nowrap;
     }
 
-    .nav-link:hover, .nav-link.active {
+    .nav-link:hover {
       color: var(--primary);
     }
 
     .lang-switcher {
-      display: flex;
-      background: var(--surface);
-      border: 1px solid var(--surface-border);
-      border-radius: 10px;
+      display: inline-flex;
+      background: var(--surface-border);
       padding: 3px;
-      gap: 2px;
+      border-radius: 999px;
     }
 
     .lang-btn {
-      border: none;
-      background: transparent;
-      padding: 6px 12px;
-      font-size: 0.82rem;
+      padding: 5px 11px;
+      font-size: 0.78rem;
       font-weight: 600;
-      color: var(--text-muted);
-      border-radius: 7px;
+      border-radius: 999px;
+      border: none;
       cursor: pointer;
+      background: transparent;
+      color: var(--text-muted);
       transition: all 0.15s ease;
     }
 
     .lang-btn.active {
+      background: var(--surface);
+      color: var(--text-main);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-link {
+      padding: 7px 16px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: 999px;
       background: var(--primary);
-      color: #fff;
+      color: #FFFFFF !important;
+      text-decoration: none;
+      transition: background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .contact-link:hover {
+      background: var(--primary-hover);
     }
 
     /* MAIN CONTAINER */
     .container {
       max-width: 900px;
       margin: 0 auto;
-      padding: 40px 24px 80px;
+      padding: 44px 24px 80px;
     }
 
+    /* HERO */
     .hero {
       text-align: center;
       margin-bottom: 36px;
@@ -171,15 +188,14 @@
     .hero-badge {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: var(--primary-light);
-      color: var(--primary);
+      gap: 6px;
       padding: 6px 14px;
       border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
       font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-      border: 1px solid rgba(15, 164, 127, 0.18);
+      font-weight: 700;
+      margin-bottom: 16px;
     }
 
     .hero h2 {
@@ -188,66 +204,69 @@
       margin-bottom: 10px;
     }
 
-    .hero p {
-      font-size: 0.95rem;
+    .hero-meta {
+      font-size: 0.92rem;
       color: var(--text-muted);
     }
 
+    /* CONTENT SECTIONS */
     .section-card {
       background: var(--surface);
       border: 1px solid var(--surface-border);
       border-radius: var(--radius);
-      padding: 28px;
-      margin-bottom: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
       box-shadow: var(--card-shadow);
     }
 
     .section-card h3 {
-      font-size: 1.25rem;
+      font-size: 1.22rem;
       margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .section-card h3 .icon {
-      font-size: 1.2rem;
+      color: var(--text-main);
     }
 
     .section-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
       margin-bottom: 12px;
-      color: var(--text-main);
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
     }
 
     .section-card ul, .section-card ol {
-      margin-left: 24px;
-      margin-bottom: 14px;
+      margin: 12px 0 16px 24px;
       color: var(--text-muted);
+      font-size: 0.96rem;
     }
 
     .section-card li {
-      margin-bottom: 6px;
+      margin-bottom: 8px;
+      line-height: 1.6;
     }
 
-    .highlight-box {
-      background: var(--primary-light);
-      border: 1px solid rgba(15, 164, 127, 0.25);
-      border-radius: 12px;
-      padding: 16px 20px;
-      margin: 16px 0;
+    .section-card a {
+      color: var(--primary-hover);
+      overflow-wrap: anywhere;
     }
 
-    .highlight-box p {
-      margin: 0;
-      font-weight: 500;
-      color: var(--text-main);
+    @media (prefers-color-scheme: dark) {
+      .section-card a {
+        color: #5eead4;
+      }
+    }
+
+    .lang-btn:focus-visible, a:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
     }
 
     /* FOOTER */
     footer {
       border-top: 1px solid var(--surface-border);
-      padding: 32px 24px;
       text-align: center;
+      padding: 36px 24px;
       color: var(--text-subtle);
       font-size: 0.85rem;
     }
@@ -301,177 +320,400 @@
       .hero h2 {
         font-size: 1.7rem;
       }
+      .nav-container {
+        padding: 12px 16px;
+      }
+      .nav-link {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-container {
+        flex-wrap: wrap;
+      }
+      .nav-actions {
+        gap: 8px;
+      }
+      .brand-text span {
+        font-size: 0.66rem;
+      }
+      .contact-link {
+        padding: 6px 11px;
+      }
     }
   </style>
 </head>
-<body class="lang-ru">
+<body class="lang-kz">
 
   <!-- HEADER -->
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <img src="logo.png" alt="BalaPlan Logo" class="brand-logo">
+        <img src="logo.png" alt="BalaPlan Logo" class="brand-logo" onerror="this.style.display='none'">
         <div class="brand-text">
           <h1>BalaPlan</h1>
-          <span>Управление детским садом</span>
+          <span class="content-kz">Пайдалану шарттары</span>
+          <span class="content-ru">Условия использования</span>
+          <span class="content-en">Terms of Service</span>
         </div>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" class="nav-link">Политика</a>
-        <a href="terms.html" class="nav-link active">Условия (EULA)</a>
-      </nav>
-
-      <div class="lang-switcher">
-        <button class="lang-btn" id="btn-kz" onclick="setLang('kz')">ҚАЗ</button>
-        <button class="lang-btn active" id="btn-ru" onclick="setLang('ru')">РУС</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">ENG</button>
+      <div class="nav-actions">
+        <a href="index.html" class="nav-link">
+          <span class="content-kz">Құпиялылық саясаты</span>
+          <span class="content-ru">Политика конфиденциальности</span>
+          <span class="content-en">Privacy Policy</span>
+        </a>
+        <div class="lang-switcher">
+          <button class="lang-btn active" id="btn-kz" type="button" aria-pressed="true" onclick="setLang('kz')">ҚАЗ</button>
+          <button class="lang-btn" id="btn-ru" type="button" aria-pressed="false" onclick="setLang('ru')">РУС</button>
+          <button class="lang-btn" id="btn-en" type="button" aria-pressed="false" onclick="setLang('en')">ENG</button>
+        </div>
+        <a href="mailto:support@balaplan.kz" class="contact-link">
+          <span class="content-kz">Қолдау</span>
+          <span class="content-ru">Поддержка</span>
+          <span class="content-en">Support</span>
+        </a>
       </div>
     </div>
   </header>
 
-  <!-- CONTENT -->
   <main class="container">
 
-    <!-- ================= RUSSIAN CONTENT ================= -->
-    <div class="content-ru">
+    <!-- ================= 1. КАЗАХСКИЙ КОНТЕНТ (KZ) ================= -->
+    <div class="content-kz" lang="kk">
       <div class="hero">
-        <div class="hero-badge">📜 Юридическая информация</div>
-        <h2>Условия использования (EULA)</h2>
-        <p>Лицензионное соглашение конечного пользователя сервиса BalaPlan</p>
-        <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 4px;">Редакция: Октябрь 2026 г. • Республика Казахстан</p>
-      </div>
-
-      <div class="highlight-box">
-        <p>Используя мобильное приложение BalaPlan, вы принимаете настоящее Лицензионное соглашение, а также Стандартные условия использования Apple (Apple Standard EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary); font-weight: 600;">Apple Standard Terms of Use (EULA)</a>.</p>
+        <div class="hero-badge">BalaPlan · Қазақстан Республикасының заңнамасы</div>
+        <h2>BalaPlan пайдалану шарттары</h2>
+        <div class="hero-meta">Редакция 2.0 · Күшіне ену күні: 2026 жылғы 2 желтоқсан</div>
       </div>
 
       <section class="section-card">
-        <h3><span class="icon">1️⃣</span> 1. Общие положения и предмет соглашения</h3>
-        <p>1.1. Настоящее Пользовательское соглашение (EULA) регулирует отношения между разработчиком сервиса <strong>BalaPlan</strong> и Пользователем (руководителями, воспитателями, сотрудниками дошкольных образовательных организаций, родителями).</p>
-        <p>1.2. BalaPlan представляет собой цифровую B2B/B2C платформу автоматизации процессов детских садов: учет посещаемости воспитанников (включая фотофиксацию), табель учета рабочего времени сотрудников (УРВ) с геофиксацией, планирование питания, ведение личных карточек детей и отчетов.</p>
-        <p>1.3. Установка и запуск приложения означают полное и безоговорочное согласие со всеми пунктами настоящего Соглашения и Политикой конфиденциальности.</p>
+        <h3>1. Жалпы ережелер</h3>
+        <p>Осы Шарттар мобильді қолданбаларды, веб-сайтты және байланысты сервистерді қоса алғанда, BalaPlan платформасын пайдалануды реттейді.</p>
+        <p>BalaPlan-ды пайдалана отырып, пайдаланушы осы Шарттарды қабылдайды. Егер пайдаланушы олармен келіспесе, платформаны пайдалануды тоқтатуы тиіс.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">💳</span> 2. Подписки и встроенные покупки (In-App Purchases)</h3>
-        <p>2.1. Доступ к административным функциям управления детским садом предоставляется на основе встроенных покупок и подписок:</p>
+        <h3>2. Сервистің сипаттамасы</h3>
+        <p>BalaPlan — балабақшаларды, білім беру орталықтарын және басқа да ұйымдарды басқаруды автоматтандыруға арналған цифрлық платформа.</p>
+        <p>Платформа балаларды, топтарды, қызметкерлерді, қатысуды, төлемдерді, ваучерлерді, жұмыс уақытын және филиалдарды басқару құралдарын, сондай-ақ коммуникация, талдау және есептілік қалыптастыру құралдарын ұсынады.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>3. Есептік жазбалар</h3>
+        <p>Пайдаланушылар өздерінің есептік деректерінің сақталуын қамтамасыз етуге, дұрыс ақпарат беруге және уәкілетті емес тұлғаларға қолжетімділік бермеуге міндетті.</p>
+        <p>Білім беру ұйымы өз қызметкерлерінің өкілеттіктерін дербес айқындайды және тиісті негіздер жоғалған кезде қолжетімділікті уақтылы тоқтатуды қамтамасыз етеді.</p>
+        <p>Рұқсатсыз қол жеткізу анықталған жағдайда пайдаланушы BalaPlan қолдау қызметіне хабарлауы тиіс.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>4. Құпиялылық және дербес деректер</h3>
+        <p>Дербес деректерді өңдеу <a href="index.html">BalaPlan Құпиялылық саясатына</a> және Қазақстан Республикасының заңнамасына сәйкес жүзеге асырылады.</p>
+        <p>Білім беру ұйымы балалардың, ата-аналардың, қызметкерлердің және өзге де тұлғалардың деректерін ұсыну үшін қажетті келісімдерді алуды қоса алғанда, заңды негіздердің болуын қамтамасыз етеді.</p>
+        <p>BalaPlan өз қызметі шегінде дербес деректерді заңды түрде өңдеу және қорғау жөнінде дербес міндеттемелерді атқарады.</p>
+        <p>Тараптар дербес деректер субъектілерінің өтініштерін қарау және ақпараттық қауіпсіздік инциденттерін тергеу кезінде өзара іс-қимыл жасайды.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>5. Білім беру ұйымының міндеттері</h3>
+        <p>Білім беру ұйымы міндетті:</p>
         <ul>
-          <li><strong>Доступ на 1 месяц</strong> — 14 990 ₸</li>
-          <li><strong>Доступ на 3 месяца</strong> — 39 990 ₸</li>
-          <li><strong>Доступ на 6 месяцев</strong> — 79 990 ₸ (~$129.99 USD)</li>
-          <li><strong>Доступ на 1 год</strong> — 144 990 ₸ (~$249.99 USD)</li>
+          <li>Деректерді ұсынудың заңдылығын қамтамасыз етуге.</li>
+          <li>Ақпараттың дұрыстығы мен өзектілігін сақтауға.</li>
+          <li>Пайдаланушылардың өкілеттіктерін басқаруға.</li>
+          <li>Тиісті өкілеттіктерін жоғалтқан қызметкерлердің қолжетімділігін уақтылы тоқтатуға.</li>
+          <li>Платформаны тек заңды мақсаттарда пайдалануға.</li>
+          <li>Үшінші тұлғалардың құқықтарын бұзатын ақпаратты орналастырмауға.</li>
         </ul>
-        <p>2.2. <strong>Оплата и автопродление:</strong> Оплата списывается с учетной записи Apple ID в момент подтверждения покупки. Подписка автоматически продлевается, если автопродление не отключено пользователем минимум за 24 часа до окончания текущего периода.</p>
-        <p>2.3. <strong>Управление подпиской:</strong> Пользователь может в любое время управлять подпиской и отключить автопродление в настройках учетной записи Apple ID (Раздел «Настройки» iOS ➔ Apple ID ➔ «Подписки»).</p>
-        <p>2.4. <strong>Восстановление покупок:</strong> Пользователь может восстановить ранее приобретенную подписку с помощью кнопки «Восстановить покупки» в меню или на экране управления подпиской.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">🛡️</span> 3. Ограничения использования и безопасность</h3>
-        <p>3.1. Пользователь обязуется не использовать сервис в противоправных целях, не пытаться декомпилировать программный код, не фальсифицировать данные посещаемости и геопозиции.</p>
-        <p>3.2. Руководитель детского сада несет ответственность за правомерность внесения персональных данных воспитанников и сотрудников организации в соответствии с законодательством Республики Казахстан о персональных данных.</p>
+        <h3>6. Пайдаланушы материалдары</h3>
+        <p>Пайдаланушылар фотосуреттерді, бейнежазбаларды, құжаттарды, хабарламаларды және қаржылық мәліметтерді қоса алғанда, ұсынылатын материалдардың заңдылығы, дұрыстығы және мазмұны үшін жауап береді.</p>
+        <p>Заңсыз материалдарды, қажетті құқықтық негіздерсіз алынған ақпаратты және платформаны пайдалану мақсаттарына жатпайтын мәліметтерді орналастыруға тыйым салынады.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">⚖️</span> 4. Отказ от ответственности и гарантии</h3>
-        <p>4.1. Приложение предоставляется на условиях «КАК ЕСТЬ» («AS IS»). Разработчик не несет ответственности за перебои в работе сервиса, вызванные сбоями в сетях связи или действиями сторонних провайдеров облачной инфраструктуры.</p>
+        <h3>7. Құны және төлем тәртібі</h3>
+        <p>BalaPlan-ның жекелеген функцияларына қолжетімділік ақылы негізде берілуі мүмкін.</p>
+        <p>Қызмет көрсету құны, кезеңі, төлем, жазылымды ұзарту және қызмет көрсетуді тоқтату шарттары таңдалған тарифпен және білім беру ұйымымен жасалған шартпен айқындалады.</p>
+        <p>Сынақ қолжетімділігі тараптар келіскен шарттарда берілуі мүмкін.</p>
+        <p>Қызмет көрсету құнын өзгерту шартқа және қолданылатын заңнамаға сәйкес жүзеге асырылады.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">📞</span> 5. Контакты службы поддержки</h3>
-        <p>По всем вопросам, связанным с подписками, лицензией или работой приложения:</p>
+        <h3>8. Зияткерлік меншік</h3>
+        <p>BalaPlan бағдарламалық жасақтамасына, интерфейсіне, дизайнына, құжаттамасына және платформа жасаған өзге де материалдарға құқықтар тиісті құқық иеленушілерге тиесілі.</p>
+        <p>Пайдаланушыларға платформаны оның функционалдық мақсаты шегінде пайдалану құқығы беріледі.</p>
+        <p>Пайдаланушы материалдарын жүктеу мұндай материалдарға меншік құқығының BalaPlan-ға өтуін білдірмейді.</p>
+        <p>Платформа ұсынылған материалдарды тек қызмет көрсету және заңды міндеттемелерді орындау үшін қажетті көлемде өңдеуге құқылы.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>9. Сервистің қолжетімділігі</h3>
+        <p>BalaPlan платформаның тұрақты жұмысын қамтамасыз ету үшін ақылға қонымды шараларды қабылдайды.</p>
+        <p>Техникалық қызмет көрсетуге, жаңартуларға, байланыс іркілістеріне және өзге де мән-жайларға байланысты қолжетімділіктің уақытша шектеулері туындауы мүмкін.</p>
+        <p>BalaPlan ақаулықтарды жою және сервис жұмысын қалпына келтіру шараларын қабылдайды.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>10. Тараптардың жауапкершілігі</h3>
+        <p>Әрбір тарап Қазақстан Республикасының заңнамасына және жасалған шарттарға сәйкес өз міндеттемелерін орындау үшін жауапты болады.</p>
+        <p>Заңнамада жол берілетін шекте BalaPlan тек мыналардың салдарынан туындаған зардаптар үшін жауапты болмайды:</p>
         <ul>
-          <li><strong>Email:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
-          <li><strong>WhatsApp поддержка:</strong> +7 707 907 10 99</li>
-          <li><strong>Юрисдикция:</strong> Республика Казахстан</li>
+          <li>Пайдаланушылардың дұрыс емес ақпарат беруі.</li>
+          <li>Пайдаланушылардың заңсыз әрекеттері.</li>
+          <li>Есептік деректерді уәкілетті емес тұлғаларға беру.</li>
+          <li>Білім беру ұйымының өкілеттіктерді дұрыс бөлмеуі.</li>
+          <li>Платформаның ақылға қонымды бақылауынан тыс мән-жайлар.</li>
         </ul>
+        <p>Осы ережелер BalaPlan-ды өзінің заңды немесе шарттық міндеттемелерін бұзғаны үшін жауапкершіліктен босатпайды.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>11. Пайдалануды тоқтату</h3>
+        <p>Пайдаланушы платформаны пайдалануды тоқтатуға құқылы.</p>
+        <p>Білім беру ұйымына қызмет көрсетуді тоқтату, түпкілікті есеп айырысу, деректерді ұсыну және жою тәртібі шартпен және Қазақстан Республикасының заңнамасымен айқындалады.</p>
+        <p>Осы Шарттар елеулі түрде бұзылғанда, қауіпсіздікке қатер төнгенде немесе өзге де заңды негіздер болған кезде қолжетімділік шектелуі мүмкін.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>12. Шарттарды өзгерту</h3>
+        <p>BalaPlan заңнаманың, функционалдықтың және қызмет көрсету тәртібінің өзгеруін ескере отырып, осы Шарттарды жаңартуға құқылы.</p>
+        <p>Өзгерістер платформаның ресми интернет-ресурсында жарияланады. Қолданыстағы шарттық міндеттемелерді өзгерту шартта және заңнамада көзделген тәртіппен жүзеге асырылады.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>13. Қолданылатын заңнама және байланыс</h3>
+        <p>Осы Шарттар Қазақстан Республикасының заңнамасымен реттеледі.</p>
+        <p>Туындайтын келіспеушіліктер келіссөздер жолымен, ал келісімге қол жеткізу мүмкін болмаған жағдайда — заңнамада белгіленген тәртіппен шешіледі.</p>
+        <p>Платформаны пайдалану мәселелері бойынша: <a href="mailto:support@balaplan.kz">support@balaplan.kz</a>.</p>
       </section>
     </div>
 
-    <!-- ================= KAZAKH CONTENT ================= -->
-    <div class="content-kz">
+    <!-- ================= 2. РУССКИЙ КОНТЕНТ (RU) ================= -->
+    <div class="content-ru" lang="ru">
       <div class="hero">
-        <div class="hero-badge">📜 Заңды ақпарат</div>
-        <h2>Пайдалану шарттары (EULA)</h2>
-        <p>BalaPlan қызметінің түпкі пайдаланушы лицензиялық келісімі</p>
-        <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 4px;">Редакция: Қазан 2026 ж. • Қазақстан Республикасы</p>
-      </div>
-
-      <div class="highlight-box">
-        <p>BalaPlan мобильді қосымшасын пайдалану арқылы сіз осы Пайдалану шарттарын, сондай-ақ Apple компаниясының стандартты лицензиялық келісімін (Apple Standard EULA) қабылдайсыз: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary); font-weight: 600;">Apple Standard Terms of Use (EULA)</a>.</p>
+        <div class="hero-badge">BalaPlan · Законодательство Республики Казахстан</div>
+        <h2>Условия использования BalaPlan</h2>
+        <div class="hero-meta">Редакция 2.0 · Дата вступления в силу: 2 декабря 2026 года</div>
       </div>
 
       <section class="section-card">
-        <h3><span class="icon">1️⃣</span> 1. Жалпы ережелер</h3>
-        <p>1.1. Осы Лицензиялық келісім <strong>BalaPlan</strong> сервисі мен Пайдаланушы (балабақша меңгерушілері, тәрбиешілер, қызметкерлер, ата-аналар) арасындағы құқықтық қатынастарды реттейді.</p>
-        <p>1.2. BalaPlan мектепке дейінгі ұйымдардың күнделікті жұмысын автоматтандыруға арналған кешенді жүйе болып табылады.</p>
+        <h3>1. Общие положения</h3>
+        <p>Настоящие Условия регулируют использование платформы BalaPlan, включая мобильные приложения, веб-сайт и связанные сервисы.</p>
+        <p>Используя BalaPlan, пользователь принимает настоящие Условия. Если пользователь не согласен с ними, он должен прекратить использование платформы.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">💳</span> 2. Жазылымдар және сатып алулар (In-App Purchases)</h3>
-        <p>2.1. Балабақшаны басқарудың толық мүмкіндіктері келесі мерзімдерде ұсынылады:</p>
-        <ul>
-          <li><strong>1 айлық жазылым</strong> — 14 990 ₸</li>
-          <li><strong>3 айлық жазылым</strong> — 39 990 ₸</li>
-          <li><strong>6 айлық жазылым</strong> — 79 990 ₸ (~$129.99 USD)</li>
-          <li><strong>1 жылдық жазылым</strong> — 144 990 ₸ (~$249.99 USD)</li>
-        </ul>
-        <p>2.2. Төлем сатып алуды растаған кезде пайдаланушының Apple ID есептік жазбасынан алынады.</p>
-        <p>2.3. Пайдаланушы жазылымды кез келген уақытта өз құрылғысының Apple ID баптауларында басқара немесе тоқтата алады.</p>
+        <h3>2. Описание сервиса</h3>
+        <p>BalaPlan — цифровая платформа для автоматизации управления детскими садами, образовательными центрами и другими организациями.</p>
+        <p>Платформа предоставляет инструменты управления детьми, группами, сотрудниками, посещаемостью, оплатами, ваучерами, рабочим временем и филиалами, а также средства коммуникации, аналитики и формирования отчётности.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">📞</span> 3. Байланыс және қолдау қызметі</h3>
-        <p>Сұрақтар немесе ұсыныстар бойынша:</p>
+        <h3>3. Учётные записи</h3>
+        <p>Пользователи обязаны обеспечивать сохранность своих учётных данных, предоставлять достоверную информацию и не передавать доступ неуполномоченным лицам.</p>
+        <p>Образовательная организация самостоятельно определяет полномочия своих сотрудников и обеспечивает своевременное прекращение доступа при утрате соответствующих оснований.</p>
+        <p>При обнаружении несанкционированного доступа пользователь должен уведомить службу поддержки BalaPlan.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>4. Конфиденциальность и персональные данные</h3>
+        <p>Обработка персональных данных осуществляется в соответствии с <a href="index.html">Политикой конфиденциальности BalaPlan</a> и законодательством Республики Казахстан.</p>
+        <p>Образовательная организация обеспечивает наличие законных оснований для предоставления данных детей, родителей, сотрудников и иных лиц, включая получение необходимых согласий.</p>
+        <p>BalaPlan несёт самостоятельные обязательства по законной обработке и защите персональных данных в пределах своей деятельности.</p>
+        <p>Стороны взаимодействуют при рассмотрении обращений субъектов персональных данных и расследовании инцидентов информационной безопасности.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>5. Обязанности образовательной организации</h3>
+        <p>Образовательная организация обязана:</p>
         <ul>
-          <li><strong>Электрондық пошта:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
-          <li><strong>WhatsApp:</strong> +7 707 907 10 99</li>
+          <li>Обеспечивать законность предоставления данных.</li>
+          <li>Поддерживать достоверность и актуальность информации.</li>
+          <li>Управлять полномочиями пользователей.</li>
+          <li>Своевременно прекращать доступ сотрудников, утративших соответствующие полномочия.</li>
+          <li>Использовать платформу исключительно в законных целях.</li>
+          <li>Не размещать информацию, нарушающую права третьих лиц.</li>
         </ul>
+      </section>
+
+      <section class="section-card">
+        <h3>6. Пользовательские материалы</h3>
+        <p>Пользователи несут ответственность за законность, достоверность и содержание предоставляемых материалов, включая фотографии, видеозаписи, документы, сообщения и финансовые сведения.</p>
+        <p>Запрещается размещение незаконных материалов, информации, полученной без необходимых правовых оснований, и сведений, не относящихся к целям использования платформы.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>7. Стоимость и порядок оплаты</h3>
+        <p>Доступ к отдельным функциям BalaPlan может предоставляться на платной основе.</p>
+        <p>Стоимость, период обслуживания, условия оплаты, продления подписки и прекращения обслуживания определяются выбранным тарифом и договором с образовательной организацией.</p>
+        <p>Пробный доступ может предоставляться на условиях, согласованных сторонами.</p>
+        <p>Изменение стоимости обслуживания осуществляется в соответствии с договором и применимым законодательством.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>8. Интеллектуальная собственность</h3>
+        <p>Права на программное обеспечение BalaPlan, интерфейс, дизайн, документацию и иные созданные платформой материалы принадлежат соответствующим правообладателям.</p>
+        <p>Пользователям предоставляется право использования платформы в пределах её функционального назначения.</p>
+        <p>Загрузка пользовательских материалов не означает перехода прав собственности на такие материалы к BalaPlan.</p>
+        <p>Платформа вправе обрабатывать предоставленные материалы исключительно в объёме, необходимом для оказания услуг и исполнения законных обязательств.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>9. Доступность сервиса</h3>
+        <p>BalaPlan принимает разумные меры для обеспечения стабильной работы платформы.</p>
+        <p>Временные ограничения доступности могут возникать в связи с техническим обслуживанием, обновлениями, сбоями связи и иными обстоятельствами.</p>
+        <p>BalaPlan принимает меры для устранения неисправностей и восстановления работы сервиса.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>10. Ответственность сторон</h3>
+        <p>Каждая сторона несёт ответственность за исполнение собственных обязательств в соответствии с законодательством Республики Казахстан и заключёнными договорами.</p>
+        <p>В пределах, допускаемых законодательством, BalaPlan не несёт ответственности за последствия, возникшие исключительно вследствие:</p>
+        <ul>
+          <li>Предоставления пользователями недостоверной информации.</li>
+          <li>Неправомерных действий пользователей.</li>
+          <li>Передачи учётных данных неуполномоченным лицам.</li>
+          <li>Некорректного распределения полномочий образовательной организацией.</li>
+          <li>Обстоятельств, находящихся вне разумного контроля платформы.</li>
+        </ul>
+        <p>Настоящие положения не освобождают BalaPlan от ответственности за нарушение собственных законных или договорных обязательств.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>11. Прекращение использования</h3>
+        <p>Пользователь вправе прекратить использование платформы.</p>
+        <p>Порядок прекращения обслуживания образовательной организации, окончательных расчётов, предоставления и удаления данных определяется договором и законодательством Республики Казахстан.</p>
+        <p>Доступ может быть ограничен при существенном нарушении настоящих Условий, наличии угрозы безопасности или иных законных оснований.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>12. Изменение условий</h3>
+        <p>BalaPlan вправе обновлять настоящие Условия с учётом изменений законодательства, функциональности и порядка предоставления услуг.</p>
+        <p>Изменения публикуются на официальном интернет-ресурсе платформы. Изменение действующих договорных обязательств осуществляется в предусмотренном договором и законодательством порядке.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>13. Применимое законодательство и контакты</h3>
+        <p>Настоящие Условия регулируются законодательством Республики Казахстан.</p>
+        <p>Возникающие разногласия разрешаются путём переговоров, а при невозможности достижения соглашения — в установленном законодательством порядке.</p>
+        <p>По вопросам использования платформы: <a href="mailto:support@balaplan.kz">support@balaplan.kz</a>.</p>
       </section>
     </div>
 
-    <!-- ================= ENGLISH CONTENT ================= -->
-    <div class="content-en">
+    <!-- ================= 3. АНГЛИЙСКИЙ КОНТЕНТ (EN) ================= -->
+    <div class="content-en" lang="en">
       <div class="hero">
-        <div class="hero-badge">📜 Legal Information</div>
-        <h2>Terms of Use (EULA)</h2>
-        <p>End User License Agreement for BalaPlan Preschool Management Platform</p>
-        <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 4px;">Effective: October 2026 • Republic of Kazakhstan</p>
-      </div>
-
-      <div class="highlight-box">
-        <p>By downloading or using the BalaPlan mobile application, you agree to be bound by these Terms of Use and Apple's Standard End User License Agreement (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary); font-weight: 600;">Apple Standard Terms of Use (EULA)</a>.</p>
+        <div class="hero-badge">BalaPlan · Republic of Kazakhstan Law</div>
+        <h2>BalaPlan Terms of Service</h2>
+        <div class="hero-meta">Version 2.0 · Effective Date: 2 December 2026</div>
       </div>
 
       <section class="section-card">
-        <h3><span class="icon">1️⃣</span> 1. Scope & License Grant</h3>
-        <p>1.1. BalaPlan provides an institutional kindergarten administration and preschool management SaaS mobile platform (attendance photo verification, staff shift geofencing, nutrition and meal logs, child profiles, and reports).</p>
-        <p>1.2. The application is licensed, not sold, to you for use strictly under the terms of this Agreement and Apple's Standard EULA.</p>
+        <h3>1. General Provisions</h3>
+        <p>These Terms govern the use of the BalaPlan platform, including its mobile applications, website, and related services.</p>
+        <p>By using BalaPlan, the user accepts these Terms. If the user does not agree with them, they must discontinue using the platform.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">💳</span> 2. In-App Purchases & Auto-Renewable Subscriptions</h3>
-        <p>2.1. Access to kindergarten administration features is offered via auto-renewable subscriptions:</p>
-        <ul>
-          <li><strong>1 Month Full Access:</strong> 14,990 KZT</li>
-          <li><strong>3 Months Full Access:</strong> 39,990 KZT</li>
-          <li><strong>6 Months Full Access:</strong> 79,990 KZT ($129.99 USD)</li>
-          <li><strong>1 Year Full Access:</strong> 144,990 KZT ($249.99 USD)</li>
-        </ul>
-        <p>2.2. <strong>Billing & Auto-Renewal:</strong> Payment will be charged to your Apple ID account upon purchase confirmation. The subscription automatically renews unless auto-renewal is turned off at least 24 hours prior to the conclusion of the active subscription period.</p>
-        <p>2.3. <strong>Managing Subscriptions:</strong> You can manage or cancel your subscription at any time by navigating to your iOS device Settings ➔ Apple ID ➔ Subscriptions.</p>
-        <p>2.4. <strong>Restore Purchases:</strong> You may restore your previous purchases at any time using the "Restore Purchases" button in the app.</p>
+        <h3>2. Service Description</h3>
+        <p>BalaPlan is a digital platform designed to automate the management of kindergartens, educational centres, and other organisations.</p>
+        <p>The platform provides tools for managing children, groups, employees, attendance, payments, vouchers, working hours, and branches, as well as communication, analytics, and reporting tools.</p>
       </section>
 
       <section class="section-card">
-        <h3><span class="icon">📞</span> 3. Support & Contact</h3>
-        <p>If you have any questions regarding these Terms or the BalaPlan platform:</p>
+        <h3>3. Accounts</h3>
+        <p>Users must keep their account credentials secure, provide accurate information, and not share access with unauthorised persons.</p>
+        <p>The educational organisation independently determines the authority of its employees and ensures timely revocation of access when the relevant grounds cease.</p>
+        <p>If unauthorised access is detected, the user must notify BalaPlan support.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>4. Privacy and Personal Data</h3>
+        <p>Personal data is processed in accordance with the <a href="index.html">BalaPlan Privacy Policy</a> and the laws of the Republic of Kazakhstan.</p>
+        <p>The educational organisation ensures lawful grounds exist for submitting data of children, parents, employees, and other individuals, including obtaining necessary consents.</p>
+        <p>BalaPlan bears independent obligations for lawful processing and protection of personal data within the scope of its activities.</p>
+        <p>The parties cooperate when handling data subject requests and investigating information security incidents.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>5. Obligations of the Educational Organisation</h3>
+        <p>The educational organisation must:</p>
         <ul>
-          <li><strong>Email:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
-          <li><strong>WhatsApp:</strong> +7 707 907 10 99</li>
-          <li><strong>Jurisdiction:</strong> Republic of Kazakhstan</li>
+          <li>Ensure the lawfulness of submitted data.</li>
+          <li>Maintain the accuracy and relevance of information.</li>
+          <li>Manage user permissions.</li>
+          <li>Promptly revoke access for employees whose authority has ended.</li>
+          <li>Use the platform exclusively for lawful purposes.</li>
+          <li>Refrain from posting information that violates third-party rights.</li>
         </ul>
+      </section>
+
+      <section class="section-card">
+        <h3>6. User Content</h3>
+        <p>Users are responsible for the lawfulness, accuracy, and content of submitted materials, including photos, videos, documents, messages, and financial records.</p>
+        <p>Posting unlawful materials, information obtained without necessary legal grounds, or information unrelated to the purposes of using the platform is prohibited.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>7. Pricing and Payment</h3>
+        <p>Access to certain BalaPlan features may be provided on a paid basis.</p>
+        <p>Pricing, service period, payment terms, subscription renewal, and termination of service are determined by the selected plan and the agreement with the educational organisation.</p>
+        <p>Trial access may be granted under terms agreed by the parties.</p>
+        <p>Changes to service pricing are carried out in accordance with the agreement and applicable law.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>8. Intellectual Property</h3>
+        <p>Rights to the BalaPlan software, interface, design, documentation, and other materials created by the platform belong to their respective rights holders.</p>
+        <p>Users are granted the right to use the platform within its intended functional scope.</p>
+        <p>Uploading user materials does not transfer ownership rights over such materials to BalaPlan.</p>
+        <p>The platform is entitled to process submitted materials solely to the extent necessary to provide the services and fulfil legal obligations.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>9. Service Availability</h3>
+        <p>BalaPlan takes reasonable measures to ensure stable operation of the platform.</p>
+        <p>Temporary availability restrictions may occur due to maintenance, updates, communication failures, or other circumstances.</p>
+        <p>BalaPlan takes measures to resolve malfunctions and restore service operation.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>10. Liability of the Parties</h3>
+        <p>Each party is responsible for fulfilling its own obligations in accordance with the laws of the Republic of Kazakhstan and concluded agreements.</p>
+        <p>To the extent permitted by law, BalaPlan is not liable for consequences arising solely from:</p>
+        <ul>
+          <li>Submission of inaccurate information by users.</li>
+          <li>Unlawful actions of users.</li>
+          <li>Disclosure of account credentials to unauthorised persons.</li>
+          <li>Improper allocation of permissions by the educational organisation.</li>
+          <li>Circumstances beyond the reasonable control of the platform.</li>
+        </ul>
+        <p>These provisions do not relieve BalaPlan of liability for breaching its own statutory or contractual obligations.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>11. Termination</h3>
+        <p>A user may stop using the platform at any time.</p>
+        <p>The procedure for terminating service to an educational organisation, final settlements, and providing and deleting data is governed by the agreement and the laws of the Republic of Kazakhstan.</p>
+        <p>Access may be restricted in the event of a material breach of these Terms, a security threat, or other lawful grounds.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>12. Changes to These Terms</h3>
+        <p>BalaPlan may update these Terms in view of changes in legislation, functionality, and service delivery procedures.</p>
+        <p>Updates are published on the official online resource of the platform. Amendments to existing contractual obligations are carried out as prescribed by the agreement and applicable law.</p>
+      </section>
+
+      <section class="section-card">
+        <h3>13. Governing Law and Contact</h3>
+        <p>These Terms are governed by the laws of the Republic of Kazakhstan.</p>
+        <p>Disputes are resolved through negotiations, and if no agreement is reached, in the manner established by law.</p>
+        <p>For questions regarding the use of the platform: <a href="mailto:support@balaplan.kz">support@balaplan.kz</a>.</p>
       </section>
     </div>
 
@@ -479,28 +721,30 @@
 
   <!-- FOOTER -->
   <footer>
-    <p>© <span id="year">2026</span> BalaPlan. Барлық құқықтар қорғалған • Все права защищены • All rights reserved.</p>
-    <p style="margin-top: 6px;"><a href="index.html">Политика конфиденциальности (Privacy Policy)</a> • <a href="terms.html">Условия использования (EULA)</a></p>
+    <p>© <span id="year">2026</span> BalaPlan · Барлық құқықтар қорғалған · Все права защищены · All rights reserved.</p>
+    <p style="margin-top: 6px;"><a href="index.html">Политика конфиденциальности (Privacy Policy)</a> · <a href="terms.html">Условия использования (Terms of Service)</a> · <a href="mailto:support@balaplan.kz">support@balaplan.kz</a></p>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
     function setLang(lang) {
+      if (!['kz', 'ru', 'en'].includes(lang)) return;
       document.body.classList.remove('lang-kz', 'lang-ru', 'lang-en');
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-
-      if (lang === 'kz') {
-        document.body.classList.add('lang-kz');
-        document.getElementById('btn-kz').classList.add('active');
-      } else if (lang === 'en') {
-        document.body.classList.add('lang-en');
-        document.getElementById('btn-en').classList.add('active');
-      } else {
-        document.body.classList.add('lang-ru');
-        document.getElementById('btn-ru').classList.add('active');
-      }
+      document.body.classList.add('lang-' + lang);
+      document.documentElement.lang = lang === 'kz' ? 'kk' : lang;
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        var active = b.id === 'btn-' + lang;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      document.title = {
+        kz: 'BalaPlan пайдалану шарттары',
+        ru: 'Условия использования — BalaPlan',
+        en: 'BalaPlan Terms of Service'
+      }[lang];
     }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setLang('kz');
   </script>
 </body>
 </html>
