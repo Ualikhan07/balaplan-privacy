@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Условия использования (EULA) — BalaPlan</title>
+  <meta name="description" content="Пайдалану шарттары / Условия использования (EULA) / Terms of Use сервиса BalaPlan — автоматизация и управление детскими садами Республики Казахстан.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0FA47F;
+      --primary-hover: #0c8c6c;
+      --primary-light: rgba(15, 164, 127, 0.08);
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-border: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --text-subtle: #94A3B8;
+      --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0F17;
+        --surface: #111827;
+        --surface-border: #1F2937;
+        --text-main: #F8FAFC;
+        --text-muted: #94A3B8;
+        --text-subtle: #64748B;
+        --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.88);
+      border-bottom: 1px solid var(--surface-border);
+    }
+    @media (prefers-color-scheme: dark) {
+      header {
+        background: rgba(17, 24, 39, 0.88);
+      }
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(15, 164, 127, 0.25);
+    }
+
+    .brand-text h1 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .brand-text span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .nav-link {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary);
+    }
+
+    .lang-switcher {
+      display: flex;
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      border: 1px solid rgba(15, 164, 127, 0.18);
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .section-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-card h3 .icon {
+      font-size: 1.2rem;
+    }
+
+    .section-card p {
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    .section-card ul, .section-card ol {
+      margin-left: 24px;
+      margin-bottom: 14px;
+      color: var(--text-muted);
+    }
+
+    .section-card li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: var(--primary-light);
+      border: 1px solid rgba(15, 164, 127, 0.25);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--surface-border);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--text-subtle);
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* 3-LANGUAGE TOGGLE LOGIC */
+    .content-kz,
+    .content-en {
+      display: none;
+    }
+
+    .content-ru {
+      display: block;
+    }
+
+    body.lang-kz .content-ru,
+    body.lang-kz .content-en {
+      display: none !important;
+    }
+    body.lang-kz .content-kz {
+      display: block !important;
+    }
+
+    body.lang-ru .content-kz,
+    body.lang-ru .content-en {
+      display: none !important;
+    }
+    body.lang-ru .content-ru {
+      display: block !important;
+    }
+
+    body.lang-en .content-kz,
+    body.lang-en .content-ru {
+      display: none !important;
+    }
+    body.lang-en .content-en {
+      display: block !important;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 16px 60px;
+      }
+      .section-card {
+        padding: 22px 18px;
+      }
+      .hero h2 {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body class="lang-ru">
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="BalaPlan Logo" class="brand-logo">
+        <div class="brand-text">
+          <h1>BalaPlan</h1>
+          <span>Управление детским садом</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Политика</a>
+        <a href="terms.html" class="nav-link active">Условия (EULA)</a>
+      </nav>
+
+      <div class="lang-switcher">
+        <button class="lang-btn" id="btn-kz" onclick="setLang('kz')">ҚАЗ</button>
+        <button class="lang-btn active" id="btn-ru" onclick="setLang('ru')">РУС</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <!-- ================= RUSSIAN CONTENT ================= -->
+    <div class="content-ru">
+      <div class="hero">
+        <div class="hero-badge">📜 Юридическая информация</div>
+        <h2>Условия использования (EULA)</h2>
+        <p>Лицензионное соглашение конечного пользователя сервиса BalaPlan</p>
+        <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 4px;">Редакция: Октябрь 2026 г. • Республика Казахстан</p>
+      </div>
+
+      <div class="highlight-box">
+        <p>Используя мобильное приложение BalaPlan, вы принимаете настоящее Лицензионное соглашение, а также Стандартные условия использования Apple (Apple Standard EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary); font-weight: 600;">Apple Standard Terms of Use (EULA)</a>.</p>
+      </div>
+
+      <section class="section-card">
+        <h3><span class="icon">1️⃣</span> 1. Общие положения и предмет соглашения</h3>
+        <p>1.1. Настоящее Пользовательское соглашение (EULA) регулирует отношения между разработчиком сервиса <strong>BalaPlan</strong> и Пользователем (руководителями, воспитателями, сотрудниками дошкольных образовательных организаций, родителями).</p>
+        <p>1.2. BalaPlan представляет собой цифровую B2B/B2C платформу автоматизации процессов детских садов: учет посещаемости воспитанников (включая фотофиксацию), табель учета рабочего времени сотрудников (УРВ) с геофиксацией, планирование питания, ведение личных карточек детей и отчетов.</p>
+        <p>1.3. Установка и запуск приложения означают полное и безоговорочное согласие со всеми пунктами настоящего Соглашения и Политикой конфиденциальности.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">💳</span> 2. Подписки и встроенные покупки (In-App Purchases)</h3>
+        <p>2.1. Доступ к административным функциям управления детским садом предоставляется на основе встроенных покупок и подписок:</p>
+        <ul>
+          <li><strong>Доступ на 1 месяц</strong> — 14 990 ₸</li>
+          <li><strong>Доступ на 3 месяца</strong> — 39 990 ₸</li>
+          <li><strong>Доступ на 6 месяцев</strong> — 79 990 ₸ (~$129.99 USD)</li>
+          <li><strong>Доступ на 1 год</strong> — 144 990 ₸ (~$249.99 USD)</li>
+        </ul>
+        <p>2.2. <strong>Оплата и автопродление:</strong> Оплата списывается с учетной записи Apple ID в момент подтверждения покупки. Подписка автоматически продлевается, если автопродление не отключено пользователем минимум за 24 часа до окончания текущего периода.</p>
+        <p>2.3. <strong>Управление подпиской:</strong> Пользователь может в любое время управлять подпиской и отключить автопродление в настройках учетной записи Apple ID (Раздел «Настройки» iOS ➔ Apple ID ➔ «Подписки»).</p>
+        <p>2.4. <strong>Восстановление покупок:</strong> Пользователь может восстановить ранее приобретенную подписку с помощью кнопки «Восстановить покупки» в меню или на экране управления подпиской.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">🛡️</span> 3. Ограничения использования и безопасность</h3>
+        <p>3.1. Пользователь обязуется не использовать сервис в противоправных целях, не пытаться декомпилировать программный код, не фальсифицировать данные посещаемости и геопозиции.</p>
+        <p>3.2. Руководитель детского сада несет ответственность за правомерность внесения персональных данных воспитанников и сотрудников организации в соответствии с законодательством Республики Казахстан о персональных данных.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">⚖️</span> 4. Отказ от ответственности и гарантии</h3>
+        <p>4.1. Приложение предоставляется на условиях «КАК ЕСТЬ» («AS IS»). Разработчик не несет ответственности за перебои в работе сервиса, вызванные сбоями в сетях связи или действиями сторонних провайдеров облачной инфраструктуры.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">📞</span> 5. Контакты службы поддержки</h3>
+        <p>По всем вопросам, связанным с подписками, лицензией или работой приложения:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
+          <li><strong>WhatsApp поддержка:</strong> +7 707 907 10 99</li>
+          <li><strong>Юрисдикция:</strong> Республика Казахстан</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ================= KAZAKH CONTENT ================= -->
+    <div class="content-kz">
+      <div class="hero">
+        <div class="hero-badge">📜 Заңды ақпарат</div>
+        <h2>Пайдалану шарттары (EULA)</h2>
+        <p>BalaPlan қызметінің түпкі пайдаланушы лицензиялық келісімі</p>
+        <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 4px;">Редакция: Қазан 2026 ж. • Қазақстан Республикасы</p>
+      </div>
+
+      <div class="highlight-box">
+        <p>BalaPlan мобильді қосымшасын пайдалану арқылы сіз осы Пайдалану шарттарын, сондай-ақ Apple компаниясының стандартты лицензиялық келісімін (Apple Standard EULA) қабылдайсыз: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary); font-weight: 600;">Apple Standard Terms of Use (EULA)</a>.</p>
+      </div>
+
+      <section class="section-card">
+        <h3><span class="icon">1️⃣</span> 1. Жалпы ережелер</h3>
+        <p>1.1. Осы Лицензиялық келісім <strong>BalaPlan</strong> сервисі мен Пайдаланушы (балабақша меңгерушілері, тәрбиешілер, қызметкерлер, ата-аналар) арасындағы құқықтық қатынастарды реттейді.</p>
+        <p>1.2. BalaPlan мектепке дейінгі ұйымдардың күнделікті жұмысын автоматтандыруға арналған кешенді жүйе болып табылады.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">💳</span> 2. Жазылымдар және сатып алулар (In-App Purchases)</h3>
+        <p>2.1. Балабақшаны басқарудың толық мүмкіндіктері келесі мерзімдерде ұсынылады:</p>
+        <ul>
+          <li><strong>1 айлық жазылым</strong> — 14 990 ₸</li>
+          <li><strong>3 айлық жазылым</strong> — 39 990 ₸</li>
+          <li><strong>6 айлық жазылым</strong> — 79 990 ₸ (~$129.99 USD)</li>
+          <li><strong>1 жылдық жазылым</strong> — 144 990 ₸ (~$249.99 USD)</li>
+        </ul>
+        <p>2.2. Төлем сатып алуды растаған кезде пайдаланушының Apple ID есептік жазбасынан алынады.</p>
+        <p>2.3. Пайдаланушы жазылымды кез келген уақытта өз құрылғысының Apple ID баптауларында басқара немесе тоқтата алады.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">📞</span> 3. Байланыс және қолдау қызметі</h3>
+        <p>Сұрақтар немесе ұсыныстар бойынша:</p>
+        <ul>
+          <li><strong>Электрондық пошта:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
+          <li><strong>WhatsApp:</strong> +7 707 907 10 99</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ================= ENGLISH CONTENT ================= -->
+    <div class="content-en">
+      <div class="hero">
+        <div class="hero-badge">📜 Legal Information</div>
+        <h2>Terms of Use (EULA)</h2>
+        <p>End User License Agreement for BalaPlan Preschool Management Platform</p>
+        <p style="font-size: 0.85rem; color: var(--text-subtle); margin-top: 4px;">Effective: October 2026 • Republic of Kazakhstan</p>
+      </div>
+
+      <div class="highlight-box">
+        <p>By downloading or using the BalaPlan mobile application, you agree to be bound by these Terms of Use and Apple's Standard End User License Agreement (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: var(--primary); font-weight: 600;">Apple Standard Terms of Use (EULA)</a>.</p>
+      </div>
+
+      <section class="section-card">
+        <h3><span class="icon">1️⃣</span> 1. Scope & License Grant</h3>
+        <p>1.1. BalaPlan provides an institutional kindergarten administration and preschool management SaaS mobile platform (attendance photo verification, staff shift geofencing, nutrition and meal logs, child profiles, and reports).</p>
+        <p>1.2. The application is licensed, not sold, to you for use strictly under the terms of this Agreement and Apple's Standard EULA.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">💳</span> 2. In-App Purchases & Auto-Renewable Subscriptions</h3>
+        <p>2.1. Access to kindergarten administration features is offered via auto-renewable subscriptions:</p>
+        <ul>
+          <li><strong>1 Month Full Access:</strong> 14,990 KZT</li>
+          <li><strong>3 Months Full Access:</strong> 39,990 KZT</li>
+          <li><strong>6 Months Full Access:</strong> 79,990 KZT ($129.99 USD)</li>
+          <li><strong>1 Year Full Access:</strong> 144,990 KZT ($249.99 USD)</li>
+        </ul>
+        <p>2.2. <strong>Billing & Auto-Renewal:</strong> Payment will be charged to your Apple ID account upon purchase confirmation. The subscription automatically renews unless auto-renewal is turned off at least 24 hours prior to the conclusion of the active subscription period.</p>
+        <p>2.3. <strong>Managing Subscriptions:</strong> You can manage or cancel your subscription at any time by navigating to your iOS device Settings ➔ Apple ID ➔ Subscriptions.</p>
+        <p>2.4. <strong>Restore Purchases:</strong> You may restore your previous purchases at any time using the "Restore Purchases" button in the app.</p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="icon">📞</span> 3. Support & Contact</h3>
+        <p>If you have any questions regarding these Terms or the BalaPlan platform:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:support@balaplan.kz" style="color: var(--primary); font-weight: 600;">support@balaplan.kz</a></li>
+          <li><strong>WhatsApp:</strong> +7 707 907 10 99</li>
+          <li><strong>Jurisdiction:</strong> Republic of Kazakhstan</li>
+        </ul>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year">2026</span> BalaPlan. Барлық құқықтар қорғалған • Все права защищены • All rights reserved.</p>
+    <p style="margin-top: 6px;"><a href="index.html">Политика конфиденциальности (Privacy Policy)</a> • <a href="terms.html">Условия использования (EULA)</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function setLang(lang) {
+      document.body.classList.remove('lang-kz', 'lang-ru', 'lang-en');
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+
+      if (lang === 'kz') {
+        document.body.classList.add('lang-kz');
+        document.getElementById('btn-kz').classList.add('active');
+      } else if (lang === 'en') {
+        document.body.classList.add('lang-en');
+        document.getElementById('btn-en').classList.add('active');
+      } else {
+        document.body.classList.add('lang-ru');
+        document.getElementById('btn-ru').classList.add('active');
+      }
+    }
+  </script>
+</body>
+</html>
